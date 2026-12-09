@@ -117,7 +117,7 @@ The main objective of this project is to simplify employee data management throu
 **Chhama Tomar**
 
 - GitHub: [Chhamatomar](https://github.com/Chhamatomar)
-- LinkedIn: [Chhama Tomar]((https://www.linkedin.com/in/chhama-tomar-059817297/))
+- LinkedIn: [Chhama Tomar](https://www.linkedin.com/in/chhama-tomar-059817297/)
 
 ---
 
